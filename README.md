@@ -22,6 +22,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | Problem | Description |
 |---|---|
 | [Batch Shuffling & Mini-Batch Generator](https://www.tensortonic.com/problems/batch-generator?utm_source=github&utm_medium=community&utm_campaign=solutions) | Create shuffled mini-batches from NumPy feature and target arrays with reproducible ordering and final-batch handling. |
+| [Binomial Probability Mass Function](https://www.tensortonic.com/problems/binomial-pmf-cdf?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute binomial probability mass and cumulative probabilities from trial count, success probability, and outcome. |
 | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. |
 | [Compute Covariance Matrix](https://www.tensortonic.com/problems/covariance-matrix?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute a sample covariance matrix from centered observations, preserving feature-to-feature relationships. |
 | [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
